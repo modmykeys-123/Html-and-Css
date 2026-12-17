@@ -1,0 +1,59 @@
+<!DOCTYPE html>                                          * code *  
+<html>                                                          * 
+<head>                                                          *
+<title>webpage</title>                                          *
+</head>                                                         *
+</html>                                                         *
+                                                                *
+*****************************************************************
+
+-----------------------------------------------------------------------1
+         <!DOCTYPE html>   
+                |
+    this is the tag showing that this file is important !
+
+            <html>
+               |
+    this showes that the html code is !
+
+ the < is the oping tag of this and > is the closeing tag
+
+-----------------------------------------------------------------------2
+           </html>
+              |
+  this tag show that the ending of tag html
+  as it has an / therfor it comes as </-closeing html>
+ ther for all tag with the format </--->
+ are most probabaly clossing tages 
+
+-----------------------------------------------------------------------3
+
+next one is 
+                        <head>
+                           |   
+ holds behind-the-scenes info (metadata) about a page that browsers,
+ search engines, and social apps need—not the visible content itself
+
+as it has also an closing tag </head>
+
+we will write all things that dont show in the page
+but someother areas are wrten between this 2 tag 
+<head>--------</head>
+
+-----------------------------------------------------------------------4
+                    <title>
+                       |
+       this tag is used to name the page 
+
+as this tag make page with title
+
+it can be writen as 
+<title> html </title>
+
+in this html will be the title name of that page ,we can name it as 
+our wish 
+
+the title also have an closing tag therfor, the title must be between
+this 2 tages
+
+-----------------------------------------------------------------------**
